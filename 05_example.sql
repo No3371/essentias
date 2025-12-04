@@ -1,4 +1,4 @@
-INSERT INTO essentias.concept (concept_name) VALUES
+INSERT INTO concept (concept_name) VALUES
 ('global'),('actor'), ('concept'), ('instance'), ('event'),
 ('knowledge'), -- Every knowledge entry (to be referenced) should be its own knowledge instance.
 ('belief'), -- Every belief entry (to be referenced) should be its own belief instance. These are to be used to know/believe someone knowing/believing something
@@ -85,14 +85,14 @@ INSERT INTO concept_relation (concept_id, relation_id, object_id, object2_id, re
     1.0
 );
 
-INSERT INTO essentias.concept_param_numeric (concept_id, param_type_id, param_value) VALUES
+INSERT INTO concept_param_numeric (concept_id, param_type_id, param_value) VALUES
 (
     (SELECT concept_id FROM concept WHERE concept_name = 'toast'),
     (SELECT param_type_id FROM param_type WHERE param_concept_id = '+hp'),
     10
 );
 
-INSERT INTO essentias.concept_relation (concept_id, relation_id, object_id, object2_id, relevance) VALUES
+INSERT INTO concept_relation (concept_id, relation_id, object_id, object2_id, relevance) VALUES
 (
     (SELECT concept_id FROM concept WHERE concept_name = 'clothing'),
     (SELECT relation_id FROM relation WHERE relation_name = 'is a class of ?'),
@@ -108,7 +108,7 @@ INSERT INTO essentias.concept_relation (concept_id, relation_id, object_id, obje
     1.0
 );
 
-INSERT INTO essentias.concept_param_numeric (concept_id, param_type_id, param_value) VALUES
+INSERT INTO concept_param_numeric (concept_id, param_type_id, param_value) VALUES
 (
     (SELECT concept_id FROM concept WHERE concept_name = 'shirt'),
     (SELECT param_type_id FROM param_type WHERE param_concept_id = 'covering'),

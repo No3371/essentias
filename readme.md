@@ -1,4 +1,4 @@
-Essentias is a project designed to define a sqlite schema that help facilitate detailed world definition and rich npc reasoning for highly dynamic simulated virtual world.
+Essentias aims to define a sqlite schema that help facilitate detailed world definition and rich npc reasoning for highly dynamic simulated virtual world.
 
 The whole framework is based on several core elements: relation, concept, param, instance, event and knowledge.
 
